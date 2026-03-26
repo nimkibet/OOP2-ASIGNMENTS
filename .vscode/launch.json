@@ -1,0 +1,35 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Swing_QuizApp",
+            "request": "launch",
+            "mainClass": "Swing_QuizApp",
+            "projectName": "weekly assignments java_612c41d8"
+        },
+        {
+            "type": "java",
+            "name": "Swing_LibrarySearch",
+            "request": "launch",
+            "mainClass": "Swing_LibrarySearch",
+            "projectName": "weekly assignments java_612c41d8"
+        },
+        {
+            "type": "java",
+            "name": "Swing_HotelBooking",
+            "request": "launch",
+            "mainClass": "Swing_HotelBooking",
+            "projectName": "weekly assignments java_612c41d8"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        }
+    ]
+}
